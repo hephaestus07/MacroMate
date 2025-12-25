@@ -1,0 +1,15 @@
+Analyzing lib...                                                
+
+   info - Use 'const' with the constructor to improve performance - lib\app.dart:10:12 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\app.dart:11:14 - prefer_const_constructors
+  error - Expected to find ';' - lib\core\router.dart:48:10 - expected_token
+warning - Dead code - lib\core\router.dart:49:9 - dead_code
+  error - Expected an identifier - lib\core\router.dart:49:9 - missing_identifier
+  error - Unexpected text ')' - lib\core\router.dart:49:9 - unexpected_token
+   info - Unnecessary empty statement - lib\core\router.dart:49:10 - empty_statements
+warning - Unused import: 'dart:typed_data' - lib\data\services\food_vision_service.dart:2:8 - unused_import
+   info - Don't invoke 'print' in production code - lib\data\services\profile_storage_service.dart:31:7 - avoid_print
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\diary\diary_screen.dart:168:77 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\diary\diary_screen.dart:215:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\diary\diary_screen.dart:232:98 - deprecated_member_use
+
